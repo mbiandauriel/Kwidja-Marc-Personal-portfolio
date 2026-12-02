@@ -1,0 +1,47 @@
+/* Subtle motion only. Everything is visible without JS and with reduced motion. */
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgb(245 184 11 / 0.55); }
+  70% { box-shadow: 0 0 0 10px rgb(245 184 11 / 0); }
+  100% { box-shadow: 0 0 0 0 rgb(245 184 11 / 0); }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes fade-in {
+  from { opacity: 0; transform: scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Hero entrance */
+.js .hero__copy > * { animation: rise 0.7s var(--ease) both; }
+.js .hero__copy > :nth-child(1) { animation-delay: 0.05s; }
+.js .hero__copy > :nth-child(2) { animation-delay: 0.15s; }
+.js .hero__copy > :nth-child(3) { animation-delay: 0.25s; }
+.js .hero__copy > :nth-child(4) { animation-delay: 0.35s; }
+.js .hero__copy > :nth-child(5) { animation-delay: 0.45s; }
+.js .hero__copy > :nth-child(6) { animation-delay: 0.55s; }
+.js .hero__photo { animation: fade-in 0.9s var(--ease) 0.25s both; }
+
+/* Scroll reveal (class toggled by IntersectionObserver) */
+.js .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); transition-delay: var(--delay, 0s); }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+
+/* Skill tags appear in sequence */
+.js .skill-card .tags li { opacity: 0; transform: translateY(6px); transition: opacity 0.4s var(--ease), transform 0.4s var(--ease); transition-delay: calc(var(--i, 0) * 35ms + 150ms); }
+.js .skill-card.is-visible .tags li { opacity: 1; transform: none; }
+
+/* Project filtering */
+.project-card.is-entering { animation: fade-in 0.4s var(--ease) both; }
+
+/* Mobile menu */
+@media (max-width: 960px) {
+  .nav__menu { transition: opacity 0.25s var(--ease), transform 0.25s var(--ease), visibility 0.25s; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; }
+  .js .reveal, .js .skill-card .tags li { opacity: 1; transform: none; }
+}

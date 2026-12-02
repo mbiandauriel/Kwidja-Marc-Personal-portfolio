@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Applies saved/system theme before first paint and flags that JS is available -->
+  <script src="js/theme.js"></script>
+
+  <title>KWIDJA MBIANDA Marc Uriel | Software Engineer</title>
+  <meta name="description" content="Portfolio of KWIDJA MBIANDA Marc Uriel — Computer Engineering student, software engineer, tutor and community leader building practical digital solutions and technology initiatives in Cameroon.">
+  <meta name="keywords" content="Marc Uriel Kwidja Mbianda, software engineer, Cameroon, Computer Engineering, University of Buea, FastAPI, Python, React, IoT, Computer Electrical Academy, Validation++, portfolio">
+  <meta name="author" content="KWIDJA MBIANDA Marc Uriel">
+  <meta name="theme-color" content="#0b1f3a">
+
+  <!-- TODO[PORTFOLIO_DOMAIN]: replace the domain in the three URLs below once you have one -->
+  <link rel="canonical" href="https://[PORTFOLIO_DOMAIN]/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KWIDJA MBIANDA Marc Uriel | Software Engineer">
+  <meta property="og:description" content="Software Engineer | Tutor | Community Leader. I build software, teach, and lead technology communities.">
+  <meta property="og:url" content="https://[PORTFOLIO_DOMAIN]/">
+  <meta property="og:image" content="https://[PORTFOLIO_DOMAIN]/assets/images/profile/marc-profile.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Marc Uriel Kwidja Mbianda",
+    "jobTitle": "Software Engineer",
+    "email": "mailto:mbiandauriel@gmail.com",
+    "address": { "@type": "PostalAddress", "addressCountry": "CM" },
+    "alumniOf": "University of Buea",
+    "sameAs": [
+      "https://www.linkedin.com/in/marc-uriel-kwidja-mbianda-905078217/",
+      "https://github.com/mbiandauriel",
+      "https://www.facebook.com/narcuriel.mbianda"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="m8.2 13.3-1.2 8.7 5-3 5 3-1.2-8.7"/></g></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 18v4M8 22h8"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></g></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14zM20 17v4H6.5A2.5 2.5 0 0 1 4 18.5"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M18 6 6 18M6 6l12 12"/></symbol>
+  </svg>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Marc Uriel — home">
+        <span class="brand__mark" aria-hidden="true">M</span>
+        <span class="brand__name">Marc <strong>Uriel</strong></span>
+      </a>
+
+      <nav class="nav__menu" id="site-menu" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="#home" data-nav="home">Home</a></li>
+          <li><a href="#about" data-nav="about">About</a></li>
+          <li><a href="#skills" data-nav="skills">Skills</a></li>
+          <li><a href="#projects" data-nav="projects">Projects</a></li>
+          <li><a href="#experience" data-nav="experience">Experience</a></li>
+          <li><a href="#achievements" data-nav="achievements">Achievements</a></li>
+          <li><a href="#contact" data-nav="contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--accent btn--sm nav__cv" href="assets/documents/cv.pdf" download>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg> Download CV
+        </a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+        <button class="icon-btn nav__toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">
+          <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero band band--navy" id="home" aria-labelledby="hero-title">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <!-- TODO[PROFESSIONAL_STATUS]: edit this text (or delete the whole <p>) -->
+          <p class="status"><span class="status__dot" aria-hidden="true"></span> Open to opportunities</p>
+
+          <h1 id="hero-title" class="hero__name">
+            <span>KWIDJA MBIANDA</span>
+            <span class="hero__name-given">Marc Uriel</span>
+          </h1>
+
+          <p class="hero__roles" aria-label="Software Engineer, Tutor, Community Leader">
+            <span>Software Engineer</span><i aria-hidden="true">|</i><span>Tutor</span><i aria-hidden="true">|</i><span>Community Leader</span>
+          </p>
+
+          <!-- TODO[HERO_INTRO]: generic introduction — rewrite in your own words -->
+          <p class="hero__intro">
+            I build software, explore new technology, and turn ideas into practical solutions. I also teach, and I lead student communities that help people turn knowledge into real skills.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--accent" href="#projects">View My Work <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--outline" href="#contact">Contact Me</a>
+          </div>
+
+          <ul class="social" aria-label="Social links">
+            <li><a href="https://www.linkedin.com/in/marc-uriel-kwidja-mbianda-905078217/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+            <li><a href="https://github.com/mbiandauriel" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+            <li><a href="https://www.facebook.com/narcuriel.mbianda" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+          </ul>
+        </div>
+
+        <figure class="hero__photo">
+          <div class="hero__photo-frame">
+            <img src="assets/images/profile/marc-profile.webp" width="1000" height="1500" alt="Portrait of Marc Uriel Kwidja Mbianda, standing with arms crossed" fetchpriority="high">
+          </div>
+          <figcaption class="hero__tag">
+            <strong>Computer Engineering</strong>
+            <span>University of Buea · Final year</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about__media reveal">
+          <div class="about__img">
+            <img src="assets/images/profile/marc-about.webp" width="1100" height="825" alt="Marc Uriel smiling, standing with students in a classroom" loading="lazy" decoding="async">
+          </div>
+          <dl class="about__facts">
+            <div><dt>Based in</dt><dd>Yaoundé, Cameroon</dd></div>
+            <div><dt>Studying</dt><dd>Computer Engineering, University of Buea</dd></div>
+            <div><dt>Languages</dt><dd>English, French</dd></div>
+          </dl>
+        </div>
+
+        <div class="about__copy">
+          <header class="section-head reveal">
+            <p class="eyebrow"><span>01</span> About</p>
+            <h2 id="about-title">Learning by building, growing by sharing.</h2>
+          </header>
+          <!-- TODO[FINAL_ABOUT_TEXT]: replace/refine these paragraphs with your own words -->
+          <div class="prose reveal">
+            <p>I’m a Computer Engineering student and aspiring software engineer focused on building practical digital solutions. I explore software development, technology and system design — and I like to understand a problem properly before writing the first line of code.</p>
+            <p>Alongside my studies I lead initiatives that connect students with real-world skills: <strong>Computer Electrical Academy</strong>, a technology community I founded, and <strong>Validation++</strong>, a tutorial group that supports engineering and science students. I also serve as president of the Computer Engineering department.</p>
+            <p>I enjoy sharing what I learn, learning through building, and creating opportunities for others to grow.</p>
+          </div>
+          <ul class="chips reveal" aria-label="Areas of interest">
+            <li>Software engineering</li><li>Practical problem solving</li><li>Digital solutions</li><li>Education</li><li>Community building</li><li>Leadership</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span>02</span> Skills</p>
+          <h2 id="skills-title">What I work with</h2>
+          <p class="section-head__lead">Grouped by the kind of work they support — from backend APIs to embedded systems, and from system design to communication.</p>
+        </header>
+
+        <div class="skills">
+          <article class="skill-card reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg> Software Development</h3>
+            <ul class="tags">
+              <li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>REST APIs</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>HTML &amp; CSS</li><li>Dart</li><li>Flutter</li><li>MySQL</li><li>Git</li><li>GitHub</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Engineering</h3>
+            <ul class="tags">
+              <li>Computer Engineering</li><li>C / C++</li><li>IoT</li><li>Arduino</li><li>Proteus</li><li>Software Architecture</li><li>Requirements Engineering</li><li>UML</li><li>ERD</li><li>System Design</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg> Business &amp; Communication</h3>
+            <ul class="tags">
+              <li>Digital Marketing</li><li>Content Strategy</li><li>Social Media Management</li><li>Lead Generation</li><li>CRM</li><li>Business Development</li><li>Communication</li><li>Public Speaking</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <h3><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg> Design</h3>
+            <ul class="tags">
+              <li>Graphic Design</li><li>Canva</li><li>Visual Communication</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span>03</span> Projects</p>
+          <h2 id="projects-title">Things I’ve built and led</h2>
+          <p class="section-head__lead">Software systems, a technology community, a tutoring initiative and a marketing implementation.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="software" aria-pressed="false">Software</button>
+          <button type="button" class="filter" data-filter="engineering" aria-pressed="false">Engineering</button>
+          <button type="button" class="filter" data-filter="community" aria-pressed="false">Community</button>
+          <button type="button" class="filter" data-filter="education" aria-pressed="false">Education</button>
+          <button type="button" class="filter" data-filter="marketing" aria-pressed="false">Marketing</button>
+        </div>
+        <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
+
+        <div class="projects" id="project-grid">
+
+          <!-- 1 · SEMS -->
+          <article class="project-card reveal" data-category="software">
+            <!-- TODO[SEMS_IMAGE]: replace this cover with <img src="assets/images/projects/sems.webp" alt="..." loading="lazy"> -->
+            <div class="project-card__media project-card__cover" aria-hidden="true"><span>SEMS</span></div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="badge">Software</span>
+                <span class="badge badge--status">In development</span>
+              </div>
+              <h3>School Enterprise Management System (SEMS)</h3>
+              <p class="project-card__role">Software Engineering Intern / Developer · OpenTek</p>
+              <p>A modular school management platform designed to organize different aspects of educational institutions through independent but interconnected modules.</p>
+              <!-- TODO[SEMS_TECHNOLOGIES]: add <ul class="tags tags--sm"> with the stack -->
+              <!-- TODO[SEMS_LIVE_URL] / TODO[SEMS_GITHUB_URL]: add .project-card__actions buttons when available -->
+            </div>
+          </article>
+
+          <!-- 2 · Certificate Life Management -->
+          <article class="project-card reveal" data-category="software">
+            <!-- TODO[CERTIFICATE_IMAGE]: replace this cover with a real screenshot -->
+            <div class="project-card__media project-card__cover project-card__cover--alt" aria-hidden="true"><span>CLM</span></div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="badge">Software</span>
+                <span class="badge badge--status">In development</span>
+              </div>
+              <h3>Certificate Life Management System</h3>
+              <p class="project-card__role">Backend / Full-stack Developer · ANTIC</p>
+              <p>A web-based system for managing certificates throughout their lifecycle, including certificate information, status, expiry, and related management functions.</p>
+              <ul class="tags tags--sm" aria-label="Technologies">
+                <li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>React</li><li>TypeScript</li><li>Git</li><li>GitHub</li>
+              </ul>
+              <div class="project-card__actions">
+                <a class="btn btn--ghost btn--sm" href="https://github.com/mbiandauriel/certificate-lifecycle-management-system" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+                <!-- TODO[CERTIFICATE_LIVE_URL]: add a "View Project" button when deployed -->
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 · CEA -->
+          <article class="project-card reveal" data-category="community engineering">
+            <div class="project-card__media project-card__logo">
+              <img src="assets/images/projects/cea-logo.webp" width="600" height="681" alt="Computer Electrical Academy logo" loading="lazy" decoding="async">
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="badge">Technology community</span>
+                <span class="badge badge--status">Active</span>
+              </div>
+              <h3>Computer Electrical Academy (CEA)</h3>
+              <p class="project-card__role">Founder / Community Leader</p>
+              <p>A technology community founded in Buea to help computer and electrical engineering students bridge the gap between university theory and practical skills.</p>
+              <ul class="tags tags--sm" aria-label="Areas">
+                <li>Software Development</li><li>IoT</li><li>Electronics</li><li>Practical Engineering</li><li>Soft Skills</li>
+              </ul>
+              <div class="project-card__actions">
+                <a class="btn btn--ghost btn--sm" href="#community">Read more <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                <a class="btn btn--ghost btn--sm" href="https://www.facebook.com/profile.php?id=61583443727525" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg> Facebook<span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 · Validation++ -->
+          <article class="project-card reveal" data-category="education community">
+            <div class="project-card__media">
+              <img src="assets/images/projects/validation-class.webp" width="1100" height="828" alt="A packed lecture hall during a Validation++ tutorial session" loading="lazy" decoding="async">
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="badge">Education</span>
+                <span class="badge badge--status">Active</span>
+              </div>
+              <h3>Validation++</h3>
+              <p class="project-card__role">Founder / Facilitator / Mentor</p>
+              <p>An educational initiative providing tutorial support, mentorship, academic follow-up, and orientation for engineering and science students.</p>
+              <div class="project-card__actions">
+                <a class="btn btn--ghost btn--sm" href="https://www.facebook.com/validationtutorialgroup/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg> Facebook page<span class="sr-only"> (opens in a new tab)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 · OpenTek Marketing -->
+          <article class="project-card reveal" data-category="marketing">
+            <!-- TODO[OPENTEK_MARKETING_IMAGE]: replace this cover with a real image -->
+            <div class="project-card__media project-card__cover project-card__cover--mkt" aria-hidden="true"><span>MKT</span></div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="badge">Marketing / Business</span>
+                <span class="badge badge--status">Internship project</span>
+              </div>
+              <h3>OpenTek Marketing Implementation</h3>
+              <p class="project-card__role">Marketing / Business Development Intern · OpenTek</p>
+              <p>A marketing and digital communication implementation developed during my academic internship at OpenTek.</p>
+              <ul class="tags tags--sm" aria-label="Responsibilities">
+                <li>Competitor research</li><li>Target segmentation</li><li>Positioning</li><li>Lead generation</li><li>CRM pipeline</li><li>LinkedIn strategy</li><li>Facebook strategy</li><li>Content creation</li><li>Sales funnel</li><li>Customer journey mapping</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section band band--navy" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span>04</span> Experience</p>
+          <h2 id="experience-title">Where I’ve worked and led</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__date">10 Jul 2026 — 31 Jan 2027</div>
+            <div class="timeline__card">
+              <h3>OpenTek <span>· Academic Intern</span></h3>
+              <p>Worked across software engineering, system design, marketing and business development.</p>
+              <div class="timeline__cols">
+                <div>
+                  <h4>Technical work</h4>
+                  <ul class="tags tags--sm"><li>School Enterprise Management System</li><li>Requirements engineering</li><li>SRS</li><li>UML</li><li>ERD</li><li>System architecture</li><li>Software development</li></ul>
+                </div>
+                <div>
+                  <h4>Marketing &amp; business</h4>
+                  <ul class="tags tags--sm"><li>Competitor research</li><li>Lead generation</li><li>CRM</li><li>Content strategy</li><li>LinkedIn</li><li>Facebook</li><li>Positioning</li><li>Customer journey</li></ul>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__date">20 Jul 2026 — 18 Dec 2026</div>
+            <div class="timeline__card">
+              <h3>ANTIC <span>· Academic Intern</span></h3>
+              <p class="timeline__org">Agence Nationale des Technologies de l’Information et de la Communication</p>
+              <p>Full-stack software engineering work, building a complete Certificate Lifecycle Management System.</p>
+              <ul class="tags tags--sm"><li>Certificate Lifecycle Management System</li><li>ERD</li><li>System architecture</li><li>Software development</li></ul>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__date">2024 — 2026</div>
+            <div class="timeline__card">
+              <h3>Computer Engineering Department <span>· President &amp; Vice President</span></h3>
+              <p class="timeline__org">Faculty of Engineering and Technology, University of Buea</p>
+              <p>Vice President in 2024/2025, then President in 2025/2026. I lead student activities and contribute to academic, professional and community initiatives within the department.</p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__date">Sep 2021 — Dec 2024</div>
+            <div class="timeline__card">
+              <h3>Digital Communication Manager <span>· Consultant</span></h3>
+              <p class="timeline__org">Bangaro Meat, Roseshopping, AIESEC Yaoundé, Afrogold, Elisabeth and Indalo Agency</p>
+              <p>Social media management, graphic design and community management: Facebook page creation, social media strategy documents, graphic content, page management and field sales-strategy implementation.</p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__date">Apr 2021 — Jun 2021</div>
+            <div class="timeline__card">
+              <h3>EasyDelivery <span>· Digital Marketing Intern</span></h3>
+              <p class="timeline__org">National parcel transport and logistics agency</p>
+              <p>Designed and wrote publication content, published it, and managed the company Facebook page. Completed with a certificate.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ ACHIEVEMENTS ============ -->
+    <section class="section section--alt" id="achievements" aria-labelledby="achievements-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span>05</span> Achievements</p>
+          <h2 id="achievements-title">Recognition and milestones</h2>
+        </header>
+
+        <div class="achievements">
+          <article class="achievement achievement--feature reveal">
+            <div class="achievement__media">
+              <img src="assets/images/achievements/best-student.webp" width="1400" height="933" alt="Marc Uriel holding his certificate at the departmental awards event" loading="lazy" decoding="async">
+            </div>
+            <div class="achievement__body">
+              <p class="achievement__date">11 July 2026</p>
+              <h3>Best Academic and Social Student</h3>
+              <p>Awarded Best Academic and Social Student of the Computer Engineering Department, Faculty of Engineering and Technology, University of Buea.</p>
+            </div>
+          </article>
+
+          <article class="achievement reveal">
+            <svg class="icon achievement__icon" aria-hidden="true"><use href="#i-users"/></svg>
+            <h3>Founder of CEA</h3>
+            <p>Started a student-led technology community focused on practical engineering skills, and organised its first bootcamp for 12 participants.</p>
+          </article>
+          <article class="achievement reveal">
+            <svg class="icon achievement__icon" aria-hidden="true"><use href="#i-book"/></svg>
+            <h3>Founder of Validation++</h3>
+            <p>Created a tutorial group that prepares students for competitive engineering entrance exams through teaching, orientation and mentorship.</p>
+          </article>
+          <article class="achievement reveal">
+            <svg class="icon achievement__icon" aria-hidden="true"><use href="#i-mic"/></svg>
+            <h3>Speaker, STEM AINNOVATOR launch</h3>
+            <p>Invited to speak at the launch of the STEM AINNOVATOR community.</p>
+          </article>
+          <article class="achievement reveal">
+            <svg class="icon achievement__icon" aria-hidden="true"><use href="#i-award"/></svg>
+            <h3>Departmental President</h3>
+            <p>President of the Computer Engineering Department in 2025/2026, after serving as Vice President in 2024/2025.</p>
+          </article>
+          <article class="achievement reveal">
+            <svg class="icon achievement__icon" aria-hidden="true"><use href="#i-code"/></svg>
+            <h3>Software projects</h3>
+            <p>Building the School Enterprise Management System and the Certificate Life Management System during two academic internships.</p>
+          </article>
+          <!-- TODO[ADDITIONAL_ACHIEVEMENTS]: add further .achievement cards here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMMUNITY & LEADERSHIP ============ -->
+    <section class="section band band--navy" id="community" aria-labelledby="community-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span>06</span> Community &amp; Leadership</p>
+          <h2 id="community-title">Building communities that teach by doing</h2>
+          <p class="section-head__lead">Software is only part of the work. The rest is helping other students get the practical skills university alone doesn’t always give.</p>
+        </header>
+
+        <!-- CEA -->
+        <div class="split reveal">
+          <div class="split__copy">
+            <img class="split__logo" src="assets/images/projects/cea-logo.webp" width="600" height="681" alt="Computer Electrical Academy logo" loading="lazy" decoding="async">
+            <h3>Computer Electrical Academy</h3>
+            <p>CEA is a technology community, not a traditional school. I founded it in Buea so computer and electrical engineering students could learn by building, together.</p>
+            <ul class="checklist">
+              <li>Community building</li><li>Practical learning</li><li>Engineering</li><li>Collaboration</li><li>Leadership</li><li>Student development</li>
+            </ul>
+            <a class="btn btn--outline btn--sm" href="https://www.facebook.com/profile.php?id=61583443727525" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg> Follow CEA<span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+          <figure class="split__photo">
+            <img src="assets/images/community/cea-community.webp" width="1080" height="810" alt="Members of the CEA community standing together outdoors" loading="lazy" decoding="async">
+          </figure>
+        </div>
+
+        <!-- Bootcamp -->
+        <article class="feature reveal" aria-labelledby="bootcamp-title">
+          <div class="feature__head">
+            <p class="eyebrow eyebrow--plain">Featured event</p>
+            <h3 id="bootcamp-title">CEA Bootcamp 1.0 — Smart Home Mini System</h3>
+          </div>
+          <dl class="facts">
+            <div><dt>Date</dt><dd>03 – 15 March 2026</dd></div>
+            <div><dt>Location</dt><dd>Freelance Center, UB Junction, Buea</dd></div>
+            <div><dt>Participants</dt><dd>12</dd></div>
+            <div><dt>Partner</dt><dd>GEDEV TECH</dd></div>
+          </dl>
+          <ul class="tags" aria-label="Topics"><li>IoT</li><li>C / C++</li><li>Proteus</li><li>Software Development</li><li>Marketing</li></ul>
+
+          <div class="gallery gallery--bootcamp" data-gallery>
+            <button class="gallery__item gallery__item--wide" type="button" data-full="assets/images/community/bootcamp-group.webp" data-caption="CEA Bootcamp 1.0 — participants with their certificates"><img src="assets/images/community/bootcamp-group.webp" width="1200" height="900" alt="CEA Bootcamp 1.0 participants holding their certificates" loading="lazy" decoding="async"></button>
+            <button class="gallery__item" type="button" data-full="assets/images/community/bootcamp-1.webp" data-caption="Bootcamp participants with their certificates"><img src="assets/images/community/bootcamp-1.webp" width="1100" height="825" alt="Bootcamp participants holding certificates beside a laptop" loading="lazy" decoding="async"></button>
+            <button class="gallery__item" type="button" data-full="assets/images/community/bootcamp-2.webp" data-caption="Hands-on work during the bootcamp"><img src="assets/images/community/bootcamp-2.webp" width="1100" height="825" alt="Participants working on laptops during the bootcamp" loading="lazy" decoding="async"></button>
+            <button class="gallery__item" type="button" data-full="assets/images/community/bootcamp-3.webp" data-caption="Bootcamp participant receiving a certificate"><img src="assets/images/community/bootcamp-3.webp" width="900" height="1200" alt="Marc shaking hands with a bootcamp participant in front of the CEA banner" loading="lazy" decoding="async"></button>
+            <button class="gallery__item" type="button" data-full="assets/images/community/bootcamp-4.webp" data-caption="Presenting the CEA department structure"><img src="assets/images/community/bootcamp-4.webp" width="756" height="1008" alt="A presenter explaining the CEA departments structure on screen" loading="lazy" decoding="async"></button>
+          </div>
+        </article>
+
+        <!-- Workshop -->
+        <article class="feature reveal" aria-labelledby="workshop-title">
+          <div class="feature__head">
+            <p class="eyebrow eyebrow--plain">Teaching in the room</p>
+            <h3 id="workshop-title">Practical Web Development &amp; Digital Skills Workshop</h3>
+          </div>
+          <p class="feature__text">Hands-on sessions where students build alongside the facilitator rather than just watching slides.</p>
+          <div class="gallery gallery--workshop" data-gallery>
+            <button class="gallery__item gallery__item--wide" type="button" data-full="assets/images/community/workshop-group.webp" data-caption="Workshop participants and facilitators"><img src="assets/images/community/workshop-group.webp" width="1080" height="810" alt="Workshop participants and facilitators posing together" loading="lazy" decoding="async"></button>
+            <button class="gallery__item" type="button" data-full="assets/images/community/workshop-lab.webp" data-caption="Students coding during the workshop"><img src="assets/images/community/workshop-lab.webp" width="1100" height="619" alt="Students working on laptops in a classroom workshop" loading="lazy" decoding="async"></button>
+            <button class="gallery__item" type="button" data-full="assets/images/community/workshop-class.webp" data-caption="A full classroom during the workshop"><img src="assets/images/community/workshop-class.webp" width="1100" height="825" alt="Students seated in a classroom following the workshop" loading="lazy" decoding="async"></button>
+            <button class="gallery__item" type="button" data-full="assets/images/community/workshop-talk.webp" data-caption="Introducing the workshop"><img src="assets/images/community/workshop-talk.webp" width="800" height="1067" alt="Marc presenting beside a slide titled Practical Web Development and Digital Skills Workshop" loading="lazy" decoding="async"></button>
+            <button class="gallery__item" type="button" data-full="assets/images/community/workshop-hands-on.webp" data-caption="Helping students one-to-one"><img src="assets/images/community/workshop-hands-on.webp" width="1100" height="828" alt="Marc helping students at a laptop during the workshop" loading="lazy" decoding="async"></button>
+          </div>
+        </article>
+
+        <!-- Validation++ -->
+        <div class="split split--reverse reveal">
+          <div class="split__copy">
+            <img class="split__logo split__logo--wide" src="assets/images/projects/validation-logo.webp" width="700" height="467" alt="Validation++ Tutorial Group logo" loading="lazy" decoding="async">
+            <h3>Validation++ — tutoring and mentorship</h3>
+            <p>A tutorial group supporting students preparing for competitive engineering entrance examinations through academic preparation, orientation and mentorship. I teach, follow up with students and guide their orientation.</p>
+            <a class="btn btn--outline btn--sm" href="https://www.facebook.com/validationtutorialgroup/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg> Validation++ page<span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+          <div class="gallery gallery--duo" data-gallery>
+            <button class="gallery__item" type="button" data-full="assets/images/projects/validation-students-1.webp" data-caption="Exchange with students — Validation++"><img src="assets/images/projects/validation-students-1.webp" width="1100" height="825" alt="A large group of students attending a Validation++ session" loading="lazy" decoding="async"></button>
+            <button class="gallery__item" type="button" data-full="assets/images/projects/validation-teaching.webp" data-caption="Working through a problem on the board"><img src="assets/images/projects/validation-teaching.webp" width="567" height="1008" alt="Marc solving a mathematics problem on a chalkboard" loading="lazy" decoding="async"></button>
+          </div>
+        </div>
+
+        <!-- Department -->
+        <div class="split reveal">
+          <div class="split__copy">
+            <h3>Computer Engineering Department</h3>
+            <p>As president (2025/2026) after serving as vice president (2024/2025), I lead student activities and contribute to academic, professional and community initiatives within the department.</p>
+          </div>
+          <figure class="split__photo">
+            <img src="assets/images/community/exco-team.webp" width="1100" height="826" alt="The 2025/2026 departmental executive team standing together outdoors" loading="lazy" decoding="async">
+            <figcaption>The 2025/2026 departmental executive team</figcaption>
+          </figure>
+        </div>
+
+        <!-- Speaking -->
+        <article class="speaking reveal" aria-labelledby="speaking-title">
+          <svg class="icon speaking__icon" aria-hidden="true"><use href="#i-mic"/></svg>
+          <div>
+            <p class="eyebrow eyebrow--plain">Speaking</p>
+            <h3 id="speaking-title">STEM AINNOVATOR Community Launch</h3>
+            <p>Invited as a speaker to discuss sustainable communities, skills beyond the classroom, engineering, and Africa’s transformation.</p>
+            <!-- TODO[STEM_EVENT_DETAILS]: add date / venue here -->
+            <!-- TODO[STEM_EVENT_IMAGES]: add a .gallery with event photos here -->
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span>07</span> Education</p>
+          <h2 id="education-title">Education &amp; training</h2>
+        </header>
+
+        <div class="edu">
+          <article class="edu-card edu-card--primary reveal">
+            <p class="edu-card__date">October 2023 — July 2027 (expected)</p>
+            <h3>Computer Engineering</h3>
+            <p class="edu-card__org">Faculty of Engineering and Technology, University of Buea</p>
+            <p>Final-year engineering student.</p>
+          </article>
+          <article class="edu-card reveal">
+            <p class="edu-card__date">September 2016 — July 2023</p>
+            <h3>Mathematics</h3>
+            <p class="edu-card__org">Faculty of Science, University of Yaoundé 1</p>
+            <p>Completed first year. It shaped how I approach problems.</p>
+          </article>
+          <article class="edu-card reveal">
+            <p class="edu-card__date">2011 — 2016</p>
+            <h3>GCE Ordinary &amp; Advanced Level</h3>
+            <p class="edu-card__org">Government Bilingual Practicing High School, Yaoundé</p>
+            <p>Passed 8 papers at Ordinary Level and 5 at Advanced Level.</p>
+          </article>
+        </div>
+
+        <h3 class="subhead reveal">Additional training</h3>
+        <ul class="training reveal">
+          <li><strong>Python Essentials 1 &amp; 2</strong><span>Cisco Networking Academy · online</span></li>
+          <li><strong>Data Analytics Essentials</strong><span>Cisco Networking Academy · online</span></li>
+          <li><strong>Flutter mobile app development</strong><span>DelTech Hub · 3 months</span></li>
+          <li><strong>Marketing &amp; Public Relations</strong><span>AIESEC Yaoundé · 3 months</span></li>
+          <li><strong>Digital Marketing</strong><span>Ateliers Pratique, Yaoundé · 2 months</span></li>
+          <li><strong>Design Driven Entrepreneurship</strong><span>YALINETWORK · online</span></li>
+        </ul>
+        <!-- TODO[ADDITIONAL_CERTIFICATIONS]: add more <li> items here -->
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section band band--navy contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__intro reveal">
+          <p class="eyebrow"><span>08</span> Contact</p>
+          <h2 id="contact-title">Let’s Build Something Useful.</h2>
+          <p>Whether you want to discuss a project, collaboration, opportunity, or simply connect, feel free to reach out.</p>
+
+          <ul class="contact__list">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:mbiandauriel@gmail.com">mbiandauriel@gmail.com</a></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+237698239509">+237 698 239 509</a></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>Cameroon</span></li>
+          </ul>
+
+          <ul class="social" aria-label="Social links">
+            <li><a href="https://www.linkedin.com/in/marc-uriel-kwidja-mbianda-905078217/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+            <li><a href="https://github.com/mbiandauriel" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+            <li><a href="https://www.facebook.com/narcuriel.mbianda" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+          </ul>
+        </div>
+
+        <!--
+          TODO[CONTACT_FORM_ENDPOINT]: put your Formspree / Netlify / custom URL in data-endpoint.
+          Example: data-endpoint="https://formspree.io/f/xxxxxxx"
+          While it is empty, the form falls back to opening the visitor's email app (mailto).
+        -->
+        <form class="form reveal" id="contact-form" data-endpoint="" novalidate>
+          <div class="field">
+            <label for="cf-name">Name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required>
+            <p class="field__error" id="cf-name-err" hidden>Please enter your name.</p>
+          </div>
+          <div class="field">
+            <label for="cf-email">Email</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" required>
+            <p class="field__error" id="cf-email-err" hidden>Please enter a valid email address.</p>
+          </div>
+          <div class="field">
+            <label for="cf-subject">Subject</label>
+            <input id="cf-subject" name="subject" type="text" required>
+            <p class="field__error" id="cf-subject-err" hidden>Please add a subject.</p>
+          </div>
+          <div class="field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" required></textarea>
+            <p class="field__error" id="cf-message-err" hidden>Please write a message.</p>
+          </div>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+          <button class="btn btn--accent" type="submit">Send message <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer">
+      <div class="footer__brand">
+        <p class="footer__name">KWIDJA MBIANDA Marc Uriel</p>
+        <p class="footer__role">Software Engineer | Tutor | Community Leader</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="social" aria-label="Social links">
+        <li><a href="https://www.linkedin.com/in/marc-uriel-kwidja-mbianda-905078217/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+        <li><a href="https://github.com/mbiandauriel" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+        <li><a href="https://www.facebook.com/narcuriel.mbianda" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+      </ul>
+    </div>
+    <p class="footer__copy container">© <span data-year>2026</span> KWIDJA MBIANDA Marc Uriel. All rights reserved.</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
+    <button class="lightbox__close icon-btn" type="button" aria-label="Close image"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button class="lightbox__nav lightbox__prev icon-btn" type="button" aria-label="Previous image"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <figure class="lightbox__figure">
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__next icon-btn" type="button" aria-label="Next image"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+  </dialog>
+
+  <script src="js/navigation.js" defer></script>
+  <script src="js/projects.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+  <script src="js/contact.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
